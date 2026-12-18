@@ -19,9 +19,8 @@ The app is designed with a clean, responsive interface for phones and tablets, w
 - **Scanner** — use supported scanning features to digitize documents.
 - **Student Coding Labs** — access learning-oriented coding tools.
 - **Senior-Friendly Mode** — a simplified experience intended to make supported features easier to use.
-- **AI capability** — selected AI-powered features may require an internet connection and server-side Gemini API access.
 
-Feature availability can vary by release, device, Android version, and subscription plan. Check the in-app feature list for the current availability of each tool.
+.
 
 ## Design goals
 
@@ -38,7 +37,6 @@ Zaily is designed as an **offline-first utility app**, not as a promise that eve
 
 - Core tools that process data locally can work offline.
 - Features that use a remote AI service, account service, cloud synchronization, email delivery, or other server-side capability need an internet connection.
-- AI-powered functionality uses server-side Gemini API capability where enabled.
 - Some features may also depend on Android permissions or supported device hardware.
 
 The app should clearly identify features that require connectivity. Confirm the behavior of each feature on the release build before publishing.
@@ -98,31 +96,3 @@ Plan entitlements must be checked against the active subscription state. Do not 
 
 TODO: Add the verified plan names, prices, billing provider, and subscription-management URL.
 
-## Support
-
-- Website: https://zaily.gt.tc/
-- Support email: TODO — add a monitored support email.
-- Issue tracker: TODO — add the public issue-reporting URL.
-
-When reporting a problem, include the app version, Android version, device model, steps to reproduce, and a screenshot or screen recording when safe to share. Do not include passwords, private notes, financial details, or sensitive documents.
-
-## License
-
-TODO: Choose and add the correct license before publishing source code. If the project is not open source, state that clearly and do not imply that users may reuse the source.
-
-## Release checklist
-
-Before publishing a release:
-
-- [ ] Confirm version name and version code.
-- [ ] Build the release APK/AAB from the intended commit.
-- [ ] Verify signing and retain signing-key backups securely.
-- [ ] Test installation, upgrade, and launch.
-- [ ] Test core features in airplane mode and online.
-- [ ] Verify AI/server-dependent features and their error states.
-- [ ] Test phone and tablet layouts, including narrow screens.
-- [ ] Check dark and light themes.
-- [ ] Check save, reload, app restart, and data-retention behavior.
-- [ ] Verify subscription entitlements and purchase disclosures, if applicable.
-- [ ] Review permissions and privacy disclosures.
-- [ ] Publish release notes and update the changelog.
